@@ -7,7 +7,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"golang.org/x/text/unicode/runenames"
+	"github.com/aaronland/go-ucd/v17"
 )
 
 func main() {
@@ -27,7 +27,7 @@ func handleStr(str string) {
 		fmt.Println("       rune:", string(rune))
 		fmt.Println("        ord:", rune)
 		fmt.Println("byte length:", utf8.RuneLen(rune))
-		fmt.Println("       name:", runenames.Name(rune))
+		fmt.Println("       name:", ucd.Name(string(rune)))
 
 		if i < len(str)-1 {
 			fmt.Println()

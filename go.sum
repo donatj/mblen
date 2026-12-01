@@ -1,2 +1,2 @@
-golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
+github.com/aaronland/go-ucd/v17 v17.0.1 h1:eHUGgOFqutlGQYdn1slIProraVY6s3hRJNepDOxuFNk=
+github.com/aaronland/go-ucd/v17 v17.0.1/go.mod h1:pGAMdXW1lVrzmD6g6ueQmcQZC3A5m385YLPKgdQPr6k=
