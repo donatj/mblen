@@ -1,5 +1,5 @@
 module github.com/donatj/mblen
 
-go 1.26.0
+go 1.27
 
 require golang.org/x/text v0.44.0
