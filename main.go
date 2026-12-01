@@ -8,6 +8,7 @@ import (
 	"unicode/utf8"
 
 	"github.com/aaronland/go-ucd/v17"
+	"golang.org/x/text/unicode/runenames"
 )
 
 func main() {
@@ -27,10 +28,18 @@ func handleStr(str string) {
 		fmt.Println("       rune:", string(rune))
 		fmt.Println("        ord:", rune)
 		fmt.Println("byte length:", utf8.RuneLen(rune))
-		fmt.Println("       name:", ucd.Name(string(rune)))
+		fmt.Println("       name:", runeName(rune))
 
 		if i < len(str)-1 {
 			fmt.Println()
 		}
 	}
+}
+
+func runeName(r rune) string {
+	name := ucd.Name(string(r)).Name
+	if name == "" {
+		return runenames.Name(r)
+	}
+	return name
 }
